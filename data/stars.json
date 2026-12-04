@@ -1,10 +1,10 @@
 {
   "username": "imhlq",
-  "updated_at_utc": "2026-12-03T02:24:22.422307+00:00",
+  "updated_at_utc": "2026-12-04T04:22:07.830523+00:00",
   "definition": "Current stars on public owned repos and distinct public repos with authored commits or merged PRs",
   "owned_stars": 45,
-  "contributed_stars": 347,
-  "combined_stars": 392,
+  "contributed_stars": 350,
+  "combined_stars": 395,
   "unavailable_repositories": [],
   "repositories": [
     {
@@ -399,13 +399,7 @@
     },
     {
       "name": "LocalExile/LocalExile",
-      "stars": 337,
-      "owned": false,
-      "contributed": true
-    },
-    {
-      "name": "lxf505226/Path-of-Exile",
-      "stars": 0,
+      "stars": 340,
       "owned": false,
       "contributed": true
     },
