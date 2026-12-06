@@ -1,10 +1,10 @@
 {
   "username": "imhlq",
-  "updated_at_utc": "2026-12-05T12:00:46.805400+00:00",
+  "updated_at_utc": "2026-12-06T11:58:42.182093+00:00",
   "definition": "Current stars on public owned repos and distinct public repos with authored commits or merged PRs",
   "owned_stars": 45,
-  "contributed_stars": 361,
-  "combined_stars": 406,
+  "contributed_stars": 369,
+  "combined_stars": 414,
   "unavailable_repositories": [],
   "repositories": [
     {
@@ -399,7 +399,7 @@
     },
     {
       "name": "LocalExile/LocalExile",
-      "stars": 351,
+      "stars": 359,
       "owned": false,
       "contributed": true
     },
@@ -424,6 +424,12 @@
     {
       "name": "WeikangLin/IOI",
       "stars": 1,
+      "owned": false,
+      "contributed": true
+    },
+    {
+      "name": "xflxfl/LocalExile",
+      "stars": 0,
       "owned": false,
       "contributed": true
     }
