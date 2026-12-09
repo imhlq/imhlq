@@ -1,10 +1,10 @@
 {
   "username": "imhlq",
-  "updated_at_utc": "2026-12-08T14:30:46.822323+00:00",
+  "updated_at_utc": "2026-12-09T16:52:27.134706+00:00",
   "definition": "Current stars on public owned repos and distinct public repos with authored commits or merged PRs",
   "owned_stars": 45,
-  "contributed_stars": 387,
-  "combined_stars": 432,
+  "contributed_stars": 390,
+  "combined_stars": 435,
   "unavailable_repositories": [],
   "repositories": [
     {
@@ -141,6 +141,12 @@
     },
     {
       "name": "imhlq/LocalExile-Mods",
+      "stars": 0,
+      "owned": true,
+      "contributed": false
+    },
+    {
+      "name": "imhlq/MaaPetit",
       "stars": 0,
       "owned": true,
       "contributed": false
@@ -399,7 +405,7 @@
     },
     {
       "name": "LocalExile/LocalExile",
-      "stars": 377,
+      "stars": 380,
       "owned": false,
       "contributed": true
     },
