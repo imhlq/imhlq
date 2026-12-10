@@ -1,10 +1,10 @@
 {
   "username": "imhlq",
-  "updated_at_utc": "2026-12-09T16:52:27.134706+00:00",
+  "updated_at_utc": "2026-12-10T18:18:10.017816+00:00",
   "definition": "Current stars on public owned repos and distinct public repos with authored commits or merged PRs",
   "owned_stars": 45,
-  "contributed_stars": 390,
-  "combined_stars": 435,
+  "contributed_stars": 394,
+  "combined_stars": 439,
   "unavailable_repositories": [],
   "repositories": [
     {
@@ -405,7 +405,7 @@
     },
     {
       "name": "LocalExile/LocalExile",
-      "stars": 380,
+      "stars": 384,
       "owned": false,
       "contributed": true
     },
