@@ -1,10 +1,10 @@
 {
   "username": "imhlq",
-  "updated_at_utc": "2026-12-30T10:49:08.788621+00:00",
+  "updated_at_utc": "2026-12-31T11:00:40.899152+00:00",
   "definition": "Current stars on public owned repos and distinct public repos with authored commits or merged PRs",
   "owned_stars": 47,
-  "contributed_stars": 445,
-  "combined_stars": 492,
+  "contributed_stars": 448,
+  "combined_stars": 495,
   "unavailable_repositories": [],
   "repositories": [
     {
@@ -136,18 +136,6 @@
     {
       "name": "imhlq/LocalExile",
       "stars": 1,
-      "owned": true,
-      "contributed": false
-    },
-    {
-      "name": "imhlq/LocalExile-Mods",
-      "stars": 0,
-      "owned": true,
-      "contributed": false
-    },
-    {
-      "name": "imhlq/LocalExile2",
-      "stars": 0,
       "owned": true,
       "contributed": false
     },
@@ -374,12 +362,6 @@
       "contributed": false
     },
     {
-      "name": "imhlq/Waypoint",
-      "stars": 0,
-      "owned": true,
-      "contributed": false
-    },
-    {
       "name": "imhlq/wechat_jumpmore",
       "stars": 1,
       "owned": true,
@@ -411,7 +393,7 @@
     },
     {
       "name": "LocalExile/LocalExile",
-      "stars": 435,
+      "stars": 438,
       "owned": false,
       "contributed": true
     },
